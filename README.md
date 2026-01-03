@@ -1,0 +1,2 @@
+# Magic-Equation-Effect-Generator
+EffectLibでのEquationを用いて画像からエフェクトを作成することができます
